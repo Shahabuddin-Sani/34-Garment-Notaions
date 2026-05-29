@@ -1,0 +1,52 @@
+name: garment_pattern_designer
+description: Professional garment pattern design and generation application with 2D SVG export
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  provider: ^6.1.1
+  
+  # UI Components
+  cupertino_icons: ^1.0.6
+  flutter_svg: ^2.0.9
+  google_fonts: ^6.1.0
+  
+  # SVG Generation & Export
+  xml: ^6.5.0
+  path_drawing: ^1.0.1
+  
+  # File Operations
+  file_picker: ^6.1.1
+  path_provider: ^2.1.1
+  share_plus: ^7.2.1
+  permission_handler: ^11.1.0
+  
+  # Utilities
+  uuid: ^4.3.3
+  intl: ^0.18.1
+  logger: ^2.0.2+1
+  equatable: ^2.0.5
+  
+  # Math & Calculations
+  vector_math: ^2.1.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/examples/
+    - assets/bodies/

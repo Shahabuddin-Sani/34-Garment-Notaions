@@ -1,0 +1,67 @@
+{
+  "pattern_name": "basic_tee",
+  "components": {
+    "bodice_front": {
+      "panels": {
+        "front_left": {
+          "vertices": [
+            [
+              0,
+              0
+            ],
+            [
+              45,
+              0
+            ],
+            [
+              40,
+              60
+            ],
+            [
+              0,
+              58
+            ]
+          ],
+          "edges": [
+            {
+              "id": "e_shoulder",
+              "type": "Line",
+              "endpoints": [
+                0,
+                1
+              ]
+            },
+            {
+              "id": "e_armscye",
+              "type": "Curved",
+              "endpoints": [
+                1,
+                2
+              ],
+              "control_points": [
+                [
+                  42,
+                  30
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "stitches": [
+    {
+      "from": {
+        "component": "bodice_front",
+        "panel": "front_left",
+        "edge": "e_shoulder"
+      },
+      "to": {
+        "component": "bodice_back",
+        "panel": "back_left",
+        "edge": "e_shoulder"
+      }
+    }
+  ]
+}

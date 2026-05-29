@@ -1,0 +1,86 @@
+Here is your unified, production-ready master list of physical products you can manufacture. The categories are specifically tailored to the fast-growing premium, corporate, and pop-culture retail markets in Bangladesh.
+
+Each product outlines exactly how your tech stack—CNC Laser/Cutter (L), 3D Printer (3D), and Circuits/Electronics (E)—interlocks to build the final item.
+
+1. Papercraft, Birthday, & Event Stationery
+High-margin custom retail items for weddings, Eid dawats, and birthday parties.
+
+Light-Up 3D Pop-Up Cards: Multi-layered greeting cards that light up automatically when opened.
+
+Tech Mix: [L] Intricate filigree and scene cutting on 250gsm cardstock + [E] Copper tape traces, coin cell battery, and SMD LEDs triggered by a paper-latch switch.
+
+Kinematic Mechanical Cards: Cards featuring interlocking moving parts that rotate or slide to reveal messages when a tab is pulled.
+
+Tech Mix: [L] Heavy cardstock outer shell + [3D] Ultra-thin flat-printed plastic gears, pinions, and internal structural rivets.
+
+Audio-Greeting Cards: Premium custom cards that play a recorded voice message or traditional Bangla instrumentals when opened.
+
+Tech Mix: [L] Laser-scored and engraved decorative paper jacket + [E] Thin micro-speaker module, battery, and light-sensor trigger.
+
+Light-Up Cake Toppers & Banners: Custom name banners for birthday cakes that illuminate or move.
+
+Tech Mix: [L] Mirror or glitter acrylic cutouts + [3D] Food-safe plastic support stakes and battery housings + [E] Micro LEDs.
+
+2. Premium & Interactive Packaging
+Targeted at high-end local e-commerce brands, corporate hampers, and boutique apparel (Panjabi/Sari gift boxes).
+
+Rigid Luxury Gift Boxes: Sturdy, heavy-duty boxes featuring clean, laser-etched patterns and seamless magnetic closures.
+
+Tech Mix: [L] 2mm thick greyboard structural cuts wrapped in laser-engraved textured paper + [3D] Custom snap-in interior alignment dividers molded to specific products (perfumes, brassware).
+
+Smart Exhibition Display Boxes: Product packaging designed for storefronts or launch events that lights up the product when opened.
+
+Tech Mix: [L] Outer box structure cut from premium veneered MDF or acrylic + [E] 5V addressable RGB LED strips activated by a magnetic reed switch or a micro limit-switch hidden in the lid.
+
+Living-Hinge Wooden Wrap Boxes: Round or curved cylindrical boxes where the timber wraps seamlessly around the product like cloth.
+
+Tech Mix: [L] 3mm birch plywood with a precise laser-cut living-hinge pattern + [3D] Soft TPU plastic flexible internal padding inserts.
+
+3. Custom Stickers, Decals, & Branding Plates
+Targeted at tech/developer laptop culture, anime fan merchandise, and automotive customization.
+
+Die-Cut Vinyl & Laptop Decals: Sheets of high-quality kiss-cut stickers.
+
+Tech Mix: [L] Ultra-low-power vinyl line cutting (or using a modular drag-knife attachment on your CNC head for clean cuts) + [3D] Custom desktop sticker roll dispensers and sorting trays.
+
+3D Domed Product Badges: High-end raised glossy stickers used to label local electronic appliances, custom PCs, or car dashboards.
+
+Tech Mix: [L] Laser-cut metallic or reflective underlying sticker sheet + [3D] A custom 3D-printed motorized syringe pump/jig to drop clear epoxy resin flawlessly over the cut sticker to form a perfect 3D dome.
+
+Backlit Desktop Decal Plates: Glowing status signs or logos used for gaming setups and office desks.
+
+Tech Mix: [L] Opaque matte black acrylic sheet etched away to expose transparent paths + [3D] Slim desktop mounting frame + [E] Custom LED backlight strip.
+
+4. Office & Corporate Desk Utilities
+High-volume corporate gifting and workspace branding items for tech startups and corporate houses in Dhaka.
+
+Smart Desk Organizers / Caddies: Multi-tier pens, files, and phone docks with integrated charging capabilities.
+
+Tech Mix: [L] Interlocking panels cut from 3mm/5mm acrylic or polished mahogany wood veneer + [3D] Custom cable-management routing clips + [E] Embedded Qi wireless charging pad or USB hub modules.
+
+Dual-Layer Acrylic Nameplates: Premium door and desk name wedges featuring exposed, glowing text.
+
+Tech Mix: [L] Two-tone rowmark plastic or edge-lit acrylic sheets + [3D] Weighted desk pedestal base + [E] Internal hidden 5V LED strip.
+
+Living-Hinge Leather Journals: High-end corporate notebooks with flexible wooden or leather spine wraps.
+
+Tech Mix: [L] Deep laser engraving on full-grain leather covers + [3D] Custom plastic spine-binding combs or magnetic lock latches.
+
+5. Educational Toys & Smart Gadgets
+Targeted at parents looking for plastic-free, educational materials, and tech enthusiasts.
+
+Interlocking Puzzles & 3D Model Kits: Bangla/English alphabet puzzles or flat-pack 3D puzzles (like DIY wooden Rickshaws, CNGs, or historical architecture).
+
+Tech Mix: [L] High-precision vector cutting on 3mm or 5mm MDF/Plywood + [3D] Small plastic mechanical connectors or tiny wheel axels.
+
+Automated Moving Kinetic Sculptures: Decorative wooden desk toys (like a flying bird or planetary gears clock) that move smoothly on their own.
+
+Tech Mix: [L] Large geometric structural framework and gears + [3D] Heavy-duty motor couplers, bespoke non-standard gear teeth, and bearing seats + [E] Small stepper/servo motor driven by a compact microcontroller (like an ATTiny or ESP32) to smoothly cycle speeds.
+
+Smart Lamps / Photographic Lithophanes: Desk lamps that display glowing, high-contrast black-and-white photographs when turned on.
+
+Tech Mix: [L] Laser-cut geometric Jaali lattice wood panels for outer shadow effects + [3D] White plastic "Lithophane" panels (variable thickness printing that turns into a grayscale image when backlit) + [E] Warm/RGB LEDs combined with a capacitive touch module (touching the wooden chassis toggles the light).
+
+IoT Connected Desk Trackers: Small smart clocks displaying live weather or real-time internet metrics (like social media subscriber/follower counts).
+
+Tech Mix: [L] Tinted acrylic front face masking a screen panel + [3D] Internal structural chassis with mounting stand-offs + [E] OLED display screen, ESP32 Wi-Fi module, and custom circuit layout.
